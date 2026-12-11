@@ -13,6 +13,7 @@ Short for "verbose fetch", this is a Java program that fetches and displays some
     - In address order
 - USB devices
 - Parallelism benefits
+- 
 ---
 
 ## How to Build and Run
